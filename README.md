@@ -1,8 +1,6 @@
-<<<<<<< HEAD
-# devops-engineer-180-days
 My First DevOps Engineer Journey 180 Days
 =======
->>>>>>> 7660805075228f847ee1a723d80e34d93a309024
+
 # DevOps Engineer — 180 Days 🚀
 
 Welcome to my **180-Day DevOps Engineer Learning Journey**!
@@ -72,7 +70,6 @@ After building a strong DevOps foundation, I plan to expand into Application Sec
 
 *These are learning targets; I will update this section as I gain practical experience.*
 
-<<<<<<< HEAD
 ## 📂 Repository Structure
 
 ```text
@@ -136,4 +133,3 @@ I am not just learning tools. I am building the foundation for my future career.
 ⭐ Thank you for visiting my learning journey!
 =======
 ## 📂 Repository
->>>>>>> 7660805075228f847ee1a723d80e34d93a309024
