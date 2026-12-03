@@ -1,5 +1,4 @@
 My First DevOps Engineer Journey 180 Days
-=======
 
 # DevOps Engineer — 180 Days 🚀
 
@@ -131,5 +130,4 @@ I am not just learning tools. I am building the foundation for my future career.
 **Repository:** [devops-engineer-180-days](https://github.com/MphoSecOps/devops-engineer-180-days)
 
 ⭐ Thank you for visiting my learning journey!
-=======
-## 📂 Repository
+
